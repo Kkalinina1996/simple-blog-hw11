@@ -1,0 +1,20 @@
+.post {
+  padding: 30px;
+  background-color: #f8dede;
+  min-height: 300px;
+}
+
+.path {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 6px 14px;
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
